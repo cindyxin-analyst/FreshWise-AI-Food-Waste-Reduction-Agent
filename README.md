@@ -1,12 +1,12 @@
 # FreshWise — AI Food Waste Reduction Agentic Prototype
 
-AI Food Waste Reduction & Markdown Decision Support
+## AI Food Waste Reduction & Markdown Decision Support
 Python
 Streamlit
 Supply Chain Analytics
 Agentic Workflow
 
-Project Overview
+## Project Overview
 
 An interactive decision-support system that evaluates markdown options for perishable grocery inventory using inventory data, demand scenarios, store policies, and independent calculation checks.
 
