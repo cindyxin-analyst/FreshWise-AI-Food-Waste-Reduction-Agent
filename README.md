@@ -1,6 +1,29 @@
 # FreshWise — AI Food Waste Reduction Agentic Prototype
 
-BIA674 | Supply Chain Analytics
+AI Food Waste Reduction & Markdown Decision Support
+Python
+Streamlit
+Supply Chain Analytics
+Agentic Workflow
+
+Project Overview
+
+An interactive decision-support system that evaluates markdown options for perishable grocery inventory using inventory data, demand scenarios, store policies, and independent calculation checks.
+
+Key Features
+- Interactive Streamlit dashboard
+- 603 synthetic inventory lots across 20 stores
+- Policy-constrained markdown optimization
+- Agent workflow with source retrieval and validation
+- Independent numerical verification
+- Five scenario tests and twelve unit tests
+Modeled Results
+Expected contribution improvement+7.74%
+
+Expected unsold reduction−19.27%
+
+
+All operational data and outcomes are synthetic, not measured retail performance.
 
 ## What is implemented
 
