@@ -1,0 +1,51 @@
+{
+  "name": "FreshWise Decision Workflow",
+  "execution_engine": "Python standard library conditional router in agent/core.py",
+  "version": "v2",
+  "evaluation_clock": "2026-11-01",
+  "routes": {
+    "recommend_markdown": [
+      "retrieve_inventory",
+      "retrieve_policy",
+      "retrieve_demand_response",
+      "validate_inputs",
+      "evaluate_markdowns",
+      "independent_check",
+      "select_option",
+      "human_approval_gate"
+    ],
+    "explain_policy": [
+      "retrieve_policy",
+      "retrieve_procedure"
+    ],
+    "other": [
+      "intent_router",
+      "human_escalation"
+    ]
+  },
+  "stop_conditions": [
+    "missing_information",
+    "invalid_data",
+    "conflicting_sources",
+    "stale_data",
+    "food_safety_review",
+    "infeasible",
+    "verification_failed",
+    "unsupported_request"
+  ],
+  "retry_condition": "Only retry after corrected/new user-provided input or newly refreshed source data; do not auto-invent a replacement.",
+  "safety": "No external action is performed; recommendations require manager approval.",
+  "select_option": "maximize contribution subject to pricing policy and hard max_waste_units bound; ties prefer less waste then smaller discount",
+  "expanded_dataset": {
+    "inventory_lots": 603,
+    "unique_products": 30,
+    "store_ids": 20,
+    "demand_response_rows": 90,
+    "synthetic": true
+  },
+  "validation_prechecks": [
+    "check temperature_check PASS",
+    "check record_date within max age",
+    "check required numeric inputs and pricing rules"
+  ]
+}

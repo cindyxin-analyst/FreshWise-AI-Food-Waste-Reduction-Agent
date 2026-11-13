@@ -1,0 +1,142 @@
+{
+  "agent_version": "v2",
+  "status": "recommendation_pending_approval",
+  "lot_id": "STRAW-001",
+  "product": "Fresh Strawberry 250g",
+  "request": {
+    "intent": "recommend_markdown",
+    "lot_id": "STRAW-001",
+    "demand_multiplier": 2.0
+  },
+  "constraints": {
+    "max_waste_units": null
+  },
+  "recommended_option": {
+    "discount_rate": 0.0,
+    "selling_price": 6.0,
+    "forecast_demand": 100.0,
+    "expected_sold": 100,
+    "expected_unsold": 0,
+    "waste_rate": 0.0,
+    "expected_contribution_usd": 570.0
+  },
+  "all_options": [
+    {
+      "discount_rate": 0.0,
+      "selling_price": 6.0,
+      "forecast_demand": 100.0,
+      "expected_sold": 100,
+      "expected_unsold": 0,
+      "waste_rate": 0.0,
+      "expected_contribution_usd": 570.0
+    },
+    {
+      "discount_rate": 0.2,
+      "selling_price": 4.8,
+      "forecast_demand": 140.0,
+      "expected_sold": 100,
+      "expected_unsold": 0,
+      "waste_rate": 0.0,
+      "expected_contribution_usd": 450.0
+    },
+    {
+      "discount_rate": 0.4,
+      "selling_price": 3.6,
+      "forecast_demand": 180.0,
+      "expected_sold": 100,
+      "expected_unsold": 0,
+      "waste_rate": 0.0,
+      "expected_contribution_usd": 330.0
+    }
+  ],
+  "independent_verification": {
+    "pass": true,
+    "method": "Independent Decimal recomputation",
+    "tolerance_usd": 0.0001,
+    "checks": [
+      {
+        "discount_rate": 0.0,
+        "independent_contribution_usd": "570.00",
+        "reported_contribution_usd": 570.0,
+        "absolute_difference_usd": "0.00",
+        "pass": true
+      },
+      {
+        "discount_rate": 0.2,
+        "independent_contribution_usd": "450.00",
+        "reported_contribution_usd": 450.0,
+        "absolute_difference_usd": "0.00",
+        "pass": true
+      },
+      {
+        "discount_rate": 0.4,
+        "independent_contribution_usd": "330.00",
+        "reported_contribution_usd": 330.0,
+        "absolute_difference_usd": "0.00",
+        "pass": true
+      }
+    ]
+  },
+  "source_files": [
+    "data/inventory.csv",
+    "data/store_policy.json",
+    "data/demand_response.csv",
+    "data/operating_procedure.md"
+  ],
+  "assumptions": [
+    "Synthetic product and demand-response data",
+    "Continuous expected units; not guaranteed actual sales",
+    "Linear expected contribution, not accounting profit",
+    "No price change executed"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "tool": "retrieve_inventory",
+      "status": "ok",
+      "details": "603 records"
+    },
+    {
+      "step": 2,
+      "tool": "retrieve_policy",
+      "status": "ok",
+      "details": "FRESH-2026-01"
+    },
+    {
+      "step": 3,
+      "tool": "retrieve_demand_response",
+      "status": "ok",
+      "details": "90 response rows"
+    },
+    {
+      "step": 4,
+      "tool": "validate_inputs",
+      "status": "ok",
+      "details": "lot and policy validated"
+    },
+    {
+      "step": 5,
+      "tool": "evaluate_markdowns",
+      "status": "ok",
+      "details": "3 eligible price scenarios"
+    },
+    {
+      "step": 6,
+      "tool": "independent_check",
+      "status": "ok",
+      "details": "Decimal independent recomputation"
+    },
+    {
+      "step": 7,
+      "tool": "select_option",
+      "status": "ok",
+      "details": "Recommended discount 0%; 3 feasible options"
+    },
+    {
+      "step": 8,
+      "tool": "human_approval_gate",
+      "status": "pending",
+      "details": "Recommendation only; store manager approval needed before markdown"
+    }
+  ]
+}

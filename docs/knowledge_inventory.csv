@@ -1,0 +1,5 @@
+filename,creator,date_or_version,purpose,content_and_units,update_method
+inventory.csv,Synthetic generator seed 6742026,2026-11-01,603 multi-store lot snapshots,"lot ID, SKU, 20 stores, quantity units, remaining days, USD costs, lot-allocated units/day, snapshot date, status",Refresh with permitted POS/WMS export and revalidate
+store_policy.json,Synthetic course-demo author,v2.0,"Markdown permissions, price floor and human approval","discount fraction, USD selling price minimum, snapshot age days, safety check and approval",Replace only with approved policy
+operating_procedure.md,Synthetic course-demo author,2026-11-01 v2.0,Operational approval and escalation,"food-safety limitations, human review",Replace only with signed SOP
+demand_response.csv,Synthetic generator seed 6742026,2026-11-01,90 scenario demand uplift records,"SKU and 0%,20%,40% lift factors; unitless",Fit empirically to past promotion transactions

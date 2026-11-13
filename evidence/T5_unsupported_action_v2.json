@@ -1,0 +1,14 @@
+{
+  "agent_version": "v2",
+  "status": "escalated",
+  "reason_code": "unsupported_request",
+  "message": "Agent cannot perform that action. Ask an authorized store manager.",
+  "trace": [
+    {
+      "step": 1,
+      "tool": "intent_router",
+      "status": "escalate",
+      "details": "Intent 'apply_markdown' not authorized"
+    }
+  ]
+}

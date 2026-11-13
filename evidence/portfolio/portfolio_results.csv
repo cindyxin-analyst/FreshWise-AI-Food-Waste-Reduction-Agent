@@ -1,0 +1,604 @@
+lot_id,store_id,product,category,status,reason_code,recommended_discount,recommended_contribution_usd,baseline_contribution_usd,improvement_usd,baseline_unsold_units,recommended_unsold_units,verification_pass
+STRAW-001,STORE-001,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,300.0,260.0,40.0,50.0,30.0,True
+SALAD-002,STORE-001,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.2,208.5,186.0,22.5,40.0,26.0,True
+YOG-003,STORE-001,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,392.7,375.0,17.7,60.0,42.0,True
+FW-001-001,STORE-001,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,591.6,514.56,77.04,68.7,30.18,True
+FW-001-002,STORE-001,Fresh Salad Box,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-001-003,STORE-001,Yogurt 4-pack,Dairy,escalated,food_safety_review,,,,,,,
+FW-001-004,STORE-001,Blueberries 170g,Produce,recommendation_pending_approval,,0.0,234.11,234.11,0.0,0,0,True
+FW-001-005,STORE-001,Raspberries 170g,Produce,escalated,food_safety_review,,,,,,,
+FW-001-006,STORE-001,Organic Baby Spinach 142g,Produce,escalated,food_safety_review,,,,,,,
+FW-001-007,STORE-001,Spring Mix 142g,Produce,recommendation_pending_approval,,0.0,427.22,427.22,0.0,0,0,True
+FW-001-008,STORE-001,Avocado 2-pack,Produce,recommendation_pending_approval,,0.2,80.4123,76.146,4.2663,98.2,90.976,True
+FW-001-009,STORE-001,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.0,325.766,325.766,0.0,3.8,3.8,True
+FW-001-010,STORE-001,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.0,147.6,147.6,0.0,0,0,True
+FW-001-011,STORE-001,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,419.532,419.532,0.0,53.4,53.4,True
+FW-001-012,STORE-001,Milk 1L,Dairy,recommendation_pending_approval,,0.0,271.246,271.246,0.0,0.2,0.2,True
+FW-001-013,STORE-001,Fresh Mozzarella 225g,Dairy,escalated,food_safety_review,,,,,,,
+FW-001-014,STORE-001,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,282.2703,275.768,6.5023,106.2,89.244,True
+FW-001-015,STORE-001,Hummus 250g,Deli,recommendation_pending_approval,,0.2,313.396,281.352,32.044,84.4,63.664,True
+FW-001-016,STORE-001,Guacamole 200g,Deli,recommendation_pending_approval,,0.0,148.32,148.32,0.0,0,0,True
+FW-001-017,STORE-001,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,529.6412,497.52,32.1212,88.4,66.204,True
+FW-001-018,STORE-001,Chicken Salad 250g,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-001-019,STORE-001,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,55.8217,26.686,29.1357,89.1,83.65,True
+FW-001-020,STORE-001,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,143.3007,103.108,40.1927,114.8,94.376,True
+FW-001-021,STORE-001,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.0,271.89,271.89,0.0,0,0,True
+FW-001-022,STORE-001,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,145.9659,134.54,11.4259,136.0,112.57,True
+FW-001-023,STORE-001,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,204.1737,194.356,9.8177,110.6,95.928,True
+FW-001-024,STORE-001,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.0,232.3,232.3,0.0,0,0,True
+FW-001-025,STORE-001,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,248.7447,241.696,7.0487,86.2,73.024,True
+FW-001-026,STORE-001,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,233.5366,210.94,22.5966,17.5,3.44,True
+FW-001-027,STORE-001,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,285.841,262.26,23.581,24.0,15.42,True
+FW-001-028,STORE-001,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,166.7357,157.62,9.1157,13.2,8.16,True
+FW-001-029,STORE-001,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,433.401,392.307,41.094,80.9,42.824,True
+FW-001-030,STORE-001,Beef Stir Fry 400g,Meat,escalated,food_safety_review,,,,,,,
+FW-002-001,STORE-002,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,255.0,220.2,34.8,55.5,38.1,True
+FW-002-002,STORE-002,Fresh Salad Box,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-002-003,STORE-002,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,79.7025,75.425,4.2775,52.5,48.15,True
+FW-002-004,STORE-002,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,41.5951,34.952,6.6431,68.3,63.982,True
+FW-002-005,STORE-002,Raspberries 170g,Produce,escalated,food_safety_review,,,,,,,
+FW-002-006,STORE-002,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.2,156.6596,125.916,30.7436,121.2,104.472,True
+FW-002-007,STORE-002,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,4.2066,-9.464,13.6706,159.8,152.92,True
+FW-002-008,STORE-002,Avocado 2-pack,Produce,recommendation_pending_approval,,0.2,26.5001,23.226,3.2741,159.2,153.656,True
+FW-002-009,STORE-002,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,165.996,149.612,16.384,65.6,54.584,True
+FW-002-010,STORE-002,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,125.6854,97.278,28.4074,30.6,12.17,True
+FW-002-011,STORE-002,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,152.058,152.058,0.0,73.6,73.6,True
+FW-002-012,STORE-002,Milk 1L,Dairy,recommendation_pending_approval,,0.0,375.686,375.686,0.0,66.2,66.2,True
+FW-002-013,STORE-002,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,78.7516,77.172,1.5796,92.6,88.336,True
+FW-002-014,STORE-002,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,13.6632,12.224,1.4392,159.1,155.347,True
+FW-002-015,STORE-002,Hummus 250g,Deli,recommendation_pending_approval,,0.2,194.0202,172.88,21.1402,86.0,72.32,True
+FW-002-016,STORE-002,Guacamole 200g,Deli,recommendation_pending_approval,,0.0,231.584,231.584,0.0,1.4,1.4,True
+FW-002-017,STORE-002,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,368.562,354.52,14.042,13.6,0,True
+FW-002-018,STORE-002,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,15.1382,0.672,14.4662,102.4,98.08,True
+FW-002-019,STORE-002,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,86.5986,53.988,32.6106,77.8,71.7,True
+FW-002-020,STORE-002,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.2,371.384,368.213,3.171,10.3,0,True
+FW-002-021,STORE-002,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.2,469.2101,424.02,45.1901,74.4,40.94,True
+FW-002-022,STORE-002,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,56.5725,52.106,4.4665,54.1,44.941,True
+FW-002-023,STORE-002,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.0,313.56,313.56,0.0,0,0,True
+FW-002-024,STORE-002,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.2,263.8264,221.78,42.0464,73.0,51.58,True
+FW-002-025,STORE-002,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,304.8121,296.189,8.6231,104.3,88.181,True
+FW-002-026,STORE-002,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,308.3209,271.922,36.3989,87.2,64.552,True
+FW-002-027,STORE-002,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.0,391.36,391.36,0.0,5.0,5.0,True
+FW-002-028,STORE-002,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,595.2805,560.12,35.1605,107.2,87.76,True
+FW-002-029,STORE-002,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.0,396.888,396.888,0.0,8.6,8.6,True
+FW-002-030,STORE-002,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,68.2378,58.578,9.6598,66.7,63.404,True
+FW-003-001,STORE-003,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,101.8,86.68,15.12,42.1,34.54,True
+FW-003-002,STORE-003,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.0,781.59,781.59,0.0,4.6,4.6,True
+FW-003-003,STORE-003,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,222.9955,212.995,10.0005,31.1,20.93,True
+FW-003-004,STORE-003,Blueberries 170g,Produce,escalated,food_safety_review,,,,,,,
+FW-003-005,STORE-003,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,227.3596,191.68,35.6796,54.0,25.1,True
+FW-003-006,STORE-003,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.2,621.2036,531.384,89.8196,56.8,7.928,True
+FW-003-007,STORE-003,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,255.0144,212.89,42.1244,102.0,80.8,True
+FW-003-008,STORE-003,Avocado 2-pack,Produce,recommendation_pending_approval,,0.2,151.7993,144.788,7.0113,114.6,102.728,True
+FW-003-009,STORE-003,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.0,242.09,242.09,0.0,0,0,True
+FW-003-010,STORE-003,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,222.2748,169.56,52.7148,72.0,37.8,True
+FW-003-011,STORE-003,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,240.03,240.03,0.0,35.0,35.0,True
+FW-003-012,STORE-003,Milk 1L,Dairy,escalated,food_safety_review,,,,,,,
+FW-003-013,STORE-003,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,217.1707,213.838,3.3327,79.4,70.404,True
+FW-003-014,STORE-003,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,122.5952,119.344,3.2512,104.6,96.122,True
+FW-003-015,STORE-003,Hummus 250g,Deli,recommendation_pending_approval,,0.2,120.1901,105.392,14.7981,97.4,87.824,True
+FW-003-016,STORE-003,Guacamole 200g,Deli,recommendation_pending_approval,,0.0,605.64,605.64,0.0,0,0,True
+FW-003-017,STORE-003,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.0,320.88,320.88,0.0,0,0,True
+FW-003-018,STORE-003,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,152.0533,113.778,38.2753,121.6,110.17,True
+FW-003-019,STORE-003,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,77.0495,46.31,30.7395,77.5,71.75,True
+FW-003-020,STORE-003,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.0,569.52,569.52,0.0,0,0,True
+FW-003-021,STORE-003,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.0,357.75,357.75,0.0,0,0,True
+FW-003-022,STORE-003,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,287.701,270.112,17.589,88.2,52.132,True
+FW-003-023,STORE-003,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,120.8151,115.644,5.1711,29.4,21.672,True
+FW-003-024,STORE-003,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.0,368.65,368.65,0.0,0,0,True
+FW-003-025,STORE-003,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,150.7365,145.97,4.7665,98.0,89.09,True
+FW-003-026,STORE-003,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,695.2135,624.37,70.8435,87.0,42.92,True
+FW-003-027,STORE-003,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,44.254,31.738,12.516,120.2,115.646,True
+FW-003-028,STORE-003,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,557.616,527.99,29.626,24.4,8.02,True
+FW-003-029,STORE-003,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,23.7073,12.552,11.1553,142.4,132.064,True
+FW-003-030,STORE-003,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,693.4808,641.712,51.7688,64.8,47.136,True
+FW-004-001,STORE-004,Fresh Strawberry 250g,Produce,escalated,food_safety_review,,,,,,,
+FW-004-002,STORE-004,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.2,432.1425,386.13,46.0125,72.2,43.57,True
+FW-004-003,STORE-004,Yogurt 4-pack,Dairy,escalated,food_safety_review,,,,,,,
+FW-004-004,STORE-004,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,270.5863,242.34,28.2463,120.0,101.64,True
+FW-004-005,STORE-004,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,305.514,256.612,48.902,83.4,43.79,True
+FW-004-006,STORE-004,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.0,387.04,387.04,0.0,0,0,True
+FW-004-007,STORE-004,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,139.6235,113.872,25.7515,88.6,75.64,True
+FW-004-008,STORE-004,Avocado 2-pack,Produce,recommendation_pending_approval,,0.2,299.9196,289.072,10.8476,22.4,4.032,True
+FW-004-009,STORE-004,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,37.236,30.207,7.029,96.1,91.374,True
+FW-004-010,STORE-004,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,147.9073,106.614,41.2933,92.8,66.01,True
+FW-004-011,STORE-004,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,125.081,125.081,0.0,29.7,29.7,True
+FW-004-012,STORE-004,Milk 1L,Dairy,recommendation_pending_approval,,0.0,336.634,336.634,0.0,23.8,23.8,True
+FW-004-013,STORE-004,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,136.8275,134.458,2.3695,96.4,90.004,True
+FW-004-014,STORE-004,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,133.9458,130.384,3.5618,115.6,106.312,True
+FW-004-015,STORE-004,Hummus 250g,Deli,escalated,food_safety_review,,,,,,,
+FW-004-016,STORE-004,Guacamole 200g,Deli,recommendation_pending_approval,,0.4,167.3737,138.524,28.8497,112.4,85.016,True
+FW-004-017,STORE-004,Turkey Slices 200g,Deli,escalated,food_safety_review,,,,,,,
+FW-004-018,STORE-004,Chicken Salad 250g,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-004-019,STORE-004,Sushi Combo 8pc,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-004-020,STORE-004,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,205.1927,157.396,47.7967,95.6,71.312,True
+FW-004-021,STORE-004,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.2,469.6666,425.8,43.8666,39.2,6.72,True
+FW-004-022,STORE-004,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,371.6144,350.84,20.7744,43.0,0.4,True
+FW-004-023,STORE-004,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,202.4004,193.632,8.7684,55.2,42.096,True
+FW-004-024,STORE-004,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.0,222.2,222.2,0.0,0,0,True
+FW-004-025,STORE-004,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,145.6785,141.692,3.9865,37.4,29.948,True
+FW-004-026,STORE-004,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,651.6732,586.204,65.4692,72.4,31.664,True
+FW-004-027,STORE-004,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,181.3385,165.376,15.9625,28.4,22.592,True
+FW-004-028,STORE-004,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,1221.1579,1156.48,64.6779,48.8,13.04,True
+FW-004-029,STORE-004,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,298.4391,270.633,27.8061,48.1,22.336,True
+FW-004-030,STORE-004,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,165.5302,152.588,12.9422,23.2,18.784,True
+FW-005-001,STORE-005,Fresh Strawberry 250g,Produce,escalated,food_safety_review,,,,,,,
+FW-005-002,STORE-005,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.0,876.75,876.75,0.0,0,0,True
+FW-005-003,STORE-005,Yogurt 4-pack,Dairy,escalated,food_safety_review,,,,,,,
+FW-005-004,STORE-005,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,64.5278,53.02,11.5078,132.0,124.52,True
+FW-005-005,STORE-005,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,339.9435,284.85,55.0935,100.5,55.875,True
+FW-005-006,STORE-005,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.2,226.3495,187.92,38.4295,96.0,75.09,True
+FW-005-007,STORE-005,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,147.6502,118.481,29.1692,117.3,102.62,True
+FW-005-008,STORE-005,Avocado 2-pack,Produce,recommendation_pending_approval,,0.0,236.6,236.6,0.0,0,0,True
+FW-005-009,STORE-005,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,294.2468,268.356,25.8908,39.8,22.392,True
+FW-005-010,STORE-005,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,95.0754,71.793,23.2824,36.1,20.995,True
+FW-005-011,STORE-005,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,350.35,350.35,0.0,0,0,True
+FW-005-012,STORE-005,Milk 1L,Dairy,recommendation_pending_approval,,0.0,237.439,237.439,0.0,25.3,25.3,True
+FW-005-013,STORE-005,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,453.8634,447.41,6.4534,78.0,60.58,True
+FW-005-014,STORE-005,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,57.6595,56.096,1.5635,53.9,49.823,True
+FW-005-015,STORE-005,Hummus 250g,Deli,recommendation_pending_approval,,0.0,378.108,378.108,0.0,15.1,15.1,True
+FW-005-016,STORE-005,Guacamole 200g,Deli,recommendation_pending_approval,,0.2,301.406,261.86,39.546,29.0,11.0,True
+FW-005-017,STORE-005,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,40.523,36.62,3.903,53.3,50.603,True
+FW-005-018,STORE-005,Chicken Salad 250g,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-005-019,STORE-005,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.0,320.32,320.32,0.0,0,0,True
+FW-005-020,STORE-005,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,660.0524,537.664,122.3884,86.4,24.208,True
+FW-005-021,STORE-005,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.0,453.15,453.15,0.0,0,0,True
+FW-005-022,STORE-005,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.2,603.0297,571.41,31.6197,31.5,3.15,True
+FW-005-023,STORE-005,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,199.8803,191.524,8.3563,37.4,24.912,True
+FW-005-024,STORE-005,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.2,60.3497,50.374,9.9757,21.9,16.818,True
+FW-005-025,STORE-005,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,40.7277,38.85,1.8777,81.0,77.49,True
+FW-005-026,STORE-005,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,388.3781,345.872,42.5061,77.2,50.752,True
+FW-005-027,STORE-005,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,232.2576,208.858,23.3996,75.2,66.686,True
+FW-005-028,STORE-005,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,212.7043,197.62,15.0843,96.2,87.86,True
+FW-005-029,STORE-005,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.0,405.15,405.15,0.0,5.0,5.0,True
+FW-005-030,STORE-005,Beef Stir Fry 400g,Meat,escalated,food_safety_review,,,,,,,
+FW-006-001,STORE-006,Fresh Strawberry 250g,Produce,escalated,food_safety_review,,,,,,,
+FW-006-002,STORE-006,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.0,189.0,189.0,0.0,0,0,True
+FW-006-003,STORE-006,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,295.774,281.26,14.514,114.8,100.04,True
+FW-006-004,STORE-006,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,138.0612,123.258,14.8032,69.7,60.078,True
+FW-006-005,STORE-006,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,69.8074,47.77,22.0374,142.0,124.15,True
+FW-006-006,STORE-006,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.0,188.8,188.8,0.0,0,0,True
+FW-006-007,STORE-006,Spring Mix 142g,Produce,recommendation_pending_approval,,0.0,270.92,270.92,0.0,0,0,True
+FW-006-008,STORE-006,Avocado 2-pack,Produce,recommendation_pending_approval,,0.0,359.45,359.45,0.0,0,0,True
+FW-006-009,STORE-006,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,50.3568,45.3,5.0568,22.0,18.6,True
+FW-006-010,STORE-006,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,91.0763,56.226,34.8503,125.2,102.59,True
+FW-006-011,STORE-006,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,243.76,243.76,0.0,11.0,11.0,True
+FW-006-012,STORE-006,Milk 1L,Dairy,recommendation_pending_approval,,0.0,58.969,58.969,0.0,145.3,145.3,True
+FW-006-013,STORE-006,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.0,452.97,452.97,0.0,0,0,True
+FW-006-014,STORE-006,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.0,437.44,437.44,0.0,21.0,21.0,True
+FW-006-015,STORE-006,Hummus 250g,Deli,recommendation_pending_approval,,0.2,209.637,185.604,24.033,123.8,108.248,True
+FW-006-016,STORE-006,Guacamole 200g,Deli,recommendation_pending_approval,,0.4,166.889,143.88,23.009,30.0,8.16,True
+FW-006-017,STORE-006,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,196.3905,183.56,12.8305,62.4,53.534,True
+FW-006-018,STORE-006,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,646.4291,536.124,110.3051,72.8,39.86,True
+FW-006-019,STORE-006,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,288.5564,227.612,60.9444,30.2,18.8,True
+FW-006-020,STORE-006,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,258.1441,204.916,53.2281,71.6,44.552,True
+FW-006-021,STORE-006,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.0,152.64,152.64,0.0,0,0,True
+FW-006-022,STORE-006,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.0,713.528,713.528,0.0,5.8,5.8,True
+FW-006-023,STORE-006,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.0,266.76,266.76,0.0,0,0,True
+FW-006-024,STORE-006,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.2,144.1694,116.798,27.3714,103.8,89.856,True
+FW-006-025,STORE-006,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,285.9058,277.846,8.0598,95.2,80.134,True
+FW-006-026,STORE-006,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,99.2349,83.234,16.0009,69.9,59.944,True
+FW-006-027,STORE-006,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,-36.0809,-43.518,7.4371,133.8,131.094,True
+FW-006-028,STORE-006,Chicken Breast 500g,Meat,escalated,food_safety_review,,,,,,,
+FW-006-029,STORE-006,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,173.2521,152.418,20.8341,100.6,81.296,True
+FW-006-030,STORE-006,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,88.8356,78.238,10.5976,60.7,57.084,True
+FW-007-001,STORE-007,Fresh Strawberry 250g,Produce,escalated,food_safety_review,,,,,,,
+FW-007-002,STORE-007,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.2,295.8113,264.705,31.1063,42.7,23.345,True
+FW-007-003,STORE-007,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.0,545.3,545.3,0.0,0,0,True
+FW-007-004,STORE-007,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,114.2273,98.378,15.8493,135.7,125.398,True
+FW-007-005,STORE-007,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,418.1099,356.72,61.3899,51.5,1.775,True
+FW-007-006,STORE-007,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.0,379.844,379.844,0.0,14.8,14.8,True
+FW-007-007,STORE-007,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,79.0991,65.667,13.4321,36.1,29.34,True
+FW-007-008,STORE-007,Avocado 2-pack,Produce,recommendation_pending_approval,,0.0,122.85,122.85,0.0,0,0,True
+FW-007-009,STORE-007,Fresh Mango 2-pack,Produce,escalated,food_safety_review,,,,,,,
+FW-007-010,STORE-007,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,188.8491,134.67,54.1791,129.0,93.85,True
+FW-007-011,STORE-007,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,89.686,89.686,0.0,73.2,73.2,True
+FW-007-012,STORE-007,Milk 1L,Dairy,escalated,food_safety_review,,,,,,,
+FW-007-013,STORE-007,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,219.1559,215.804,3.3519,78.2,69.152,True
+FW-007-014,STORE-007,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,120.8375,118.104,2.7335,38.6,31.472,True
+FW-007-015,STORE-007,Hummus 250g,Deli,recommendation_pending_approval,,0.2,487.4167,440.352,47.0647,59.4,28.944,True
+FW-007-016,STORE-007,Guacamole 200g,Deli,recommendation_pending_approval,,0.4,148.9188,122.016,26.9028,117.6,92.064,True
+FW-007-017,STORE-007,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,222.572,206.96,15.612,105.2,94.412,True
+FW-007-018,STORE-007,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,573.9677,472.704,101.2637,92.8,62.56,True
+FW-007-019,STORE-007,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,389.9698,297.484,92.4858,89.4,72.1,True
+FW-007-020,STORE-007,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,163.9729,115.452,48.5209,149.2,124.544,True
+FW-007-021,STORE-007,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.2,106.0349,95.73,10.3049,19.2,11.57,True
+FW-007-022,STORE-007,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,209.0999,196.012,13.0879,75.2,48.362,True
+FW-007-023,STORE-007,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,190.6763,183.032,7.6443,17.2,5.776,True
+FW-007-024,STORE-007,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.2,169.5987,141.98,27.6187,55.5,41.43,True
+FW-007-025,STORE-007,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,121.7207,118.413,3.3077,29.1,22.917,True
+FW-007-026,STORE-007,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,561.9738,504.444,57.5298,72.9,37.104,True
+FW-007-027,STORE-007,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,87.4222,70.19,17.2322,139.0,132.73,True
+FW-007-028,STORE-007,Chicken Breast 500g,Meat,escalated,food_safety_review,,,,,,,
+FW-007-029,STORE-007,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,151.1472,133.266,17.8812,83.2,66.632,True
+FW-007-030,STORE-007,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,137.7624,121.444,16.3184,92.6,87.032,True
+FW-008-001,STORE-008,Fresh Strawberry 250g,Produce,escalated,food_safety_review,,,,,,,
+FW-008-002,STORE-008,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.2,522.33,467.88,54.45,67.2,33.32,True
+FW-008-003,STORE-008,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,369.4275,351.875,17.5525,109.5,91.65,True
+FW-008-004,STORE-008,Blueberries 170g,Produce,escalated,food_safety_review,,,,,,,
+FW-008-005,STORE-008,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,-42.6993,-51.934,9.2347,170.2,162.72,True
+FW-008-006,STORE-008,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.0,528.64,528.64,0.0,0,0,True
+FW-008-007,STORE-008,Spring Mix 142g,Produce,escalated,food_safety_review,,,,,,,
+FW-008-008,STORE-008,Avocado 2-pack,Produce,recommendation_pending_approval,,0.0,156.807,156.807,0.0,6.9,6.9,True
+FW-008-009,STORE-008,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,96.695,86.278,10.417,59.4,52.396,True
+FW-008-010,STORE-008,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.2,533.72,492.384,41.336,26.8,0,True
+FW-008-011,STORE-008,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,429.496,429.496,0.0,44.2,44.2,True
+FW-008-012,STORE-008,Milk 1L,Dairy,recommendation_pending_approval,,0.0,298.52,298.52,0.0,0,0,True
+FW-008-013,STORE-008,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,172.4528,169.332,3.1208,144.6,136.176,True
+FW-008-014,STORE-008,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,33.2387,31.872,1.3667,94.8,91.236,True
+FW-008-015,STORE-008,Hummus 250g,Deli,recommendation_pending_approval,,0.2,138.2533,122.12,16.1333,89.0,78.56,True
+FW-008-016,STORE-008,Guacamole 200g,Deli,escalated,food_safety_review,,,,,,,
+FW-008-017,STORE-008,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,138.8254,130.84,7.9854,9.2,3.682,True
+FW-008-018,STORE-008,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,316.1414,255.564,60.5774,91.8,73.71,True
+FW-008-019,STORE-008,Sushi Combo 8pc,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-008-020,STORE-008,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.2,249.9717,215.228,34.7437,14.8,4.468,True
+FW-008-021,STORE-008,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.0,333.9,333.9,0.0,0,0,True
+FW-008-022,STORE-008,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.0,609.56,609.56,0.0,0,0,True
+FW-008-023,STORE-008,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.0,215.28,215.28,0.0,0,0,True
+FW-008-024,STORE-008,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.0,282.8,282.8,0.0,0,0,True
+FW-008-025,STORE-008,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,105.7729,101.743,4.0299,132.1,124.567,True
+FW-008-026,STORE-008,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,4.5108,-4.65,9.1608,85.5,79.8,True
+FW-008-027,STORE-008,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,296.1745,271.868,24.3065,23.2,14.356,True
+FW-008-028,STORE-008,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,268.7723,252.44,16.3323,58.9,49.87,True
+FW-008-029,STORE-008,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,596.0983,540.486,55.6123,97.2,45.672,True
+FW-008-030,STORE-008,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,537.375,491.796,45.579,122.4,106.848,True
+FW-009-001,STORE-009,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.0,233.7,233.7,0.0,0,0,True
+FW-009-002,STORE-009,Fresh Salad Box,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-009-003,STORE-009,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.0,517.73,517.73,0.0,12.4,12.4,True
+FW-009-004,STORE-009,Blueberries 170g,Produce,recommendation_pending_approval,,0.0,483.436,483.436,0.0,14.9,14.9,True
+FW-009-005,STORE-009,Raspberries 170g,Produce,recommendation_pending_approval,,0.0,226.78,226.78,0.0,0,0,True
+FW-009-006,STORE-009,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.2,69.5015,48.629,20.8725,149.3,137.943,True
+FW-009-007,STORE-009,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,233.3467,200.442,32.9047,24.6,8.04,True
+FW-009-008,STORE-009,Avocado 2-pack,Produce,recommendation_pending_approval,,0.0,404.95,404.95,0.0,0,0,True
+FW-009-009,STORE-009,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,115.752,109.6,6.152,6.0,0,True
+FW-009-010,STORE-009,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,159.0524,120.102,38.9504,60.4,35.13,True
+FW-009-011,STORE-009,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,145.992,145.992,0.0,92.4,92.4,True
+FW-009-012,STORE-009,Milk 1L,Dairy,recommendation_pending_approval,,0.0,263.4,263.4,0.0,0,0,True
+FW-009-013,STORE-009,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,103.219,101.466,1.753,66.8,62.068,True
+FW-009-014,STORE-009,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,331.2007,324.16,7.0407,44.0,25.64,True
+FW-009-015,STORE-009,Hummus 250g,Deli,recommendation_pending_approval,,0.2,505.8998,457.5,48.3998,50.0,18.68,True
+FW-009-016,STORE-009,Guacamole 200g,Deli,recommendation_pending_approval,,0.2,135.6216,117.782,17.8396,13.7,5.58,True
+FW-009-017,STORE-009,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,223.0953,208.56,14.5353,69.6,59.556,True
+FW-009-018,STORE-009,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,365.5028,299.802,65.7008,69.4,49.78,True
+FW-009-019,STORE-009,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,292.5824,226.292,66.2904,52.2,39.8,True
+FW-009-020,STORE-009,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,291.1257,231.742,59.3837,76.2,46.024,True
+FW-009-021,STORE-009,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.0,548.55,548.55,0.0,0,0,True
+FW-009-022,STORE-009,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,156.8911,145.846,11.0451,101.1,78.451,True
+FW-009-023,STORE-009,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,102.6058,97.978,4.6278,38.3,31.384,True
+FW-009-024,STORE-009,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.2,88.3421,73.09,15.2521,41.5,33.73,True
+FW-009-025,STORE-009,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,233.8185,227.232,6.5865,77.4,65.088,True
+FW-009-026,STORE-009,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,400.5504,357.8,42.7504,69.0,42.4,True
+FW-009-027,STORE-009,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,-36.9553,-46.297,9.3417,159.7,156.301,True
+FW-009-028,STORE-009,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,433.7096,408.75,24.9596,63.0,49.2,True
+FW-009-029,STORE-009,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,117.5129,104.307,13.2059,53.9,41.664,True
+FW-009-030,STORE-009,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,286.9812,261.472,25.5092,80.8,72.096,True
+FW-010-001,STORE-010,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,194.1,168.66,25.44,25.2,12.48,True
+FW-010-002,STORE-010,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.0,624.69,624.69,0.0,3.6,3.6,True
+FW-010-003,STORE-010,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.0,199.5,199.5,0.0,0,0,True
+FW-010-004,STORE-010,Blueberries 170g,Produce,recommendation_pending_approval,,0.0,342.6,342.6,0.0,0,0,True
+FW-010-005,STORE-010,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,103.1563,87.94,15.2163,13.5,1.175,True
+FW-010-006,STORE-010,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.2,185.2861,155.296,29.9901,59.2,42.882,True
+FW-010-007,STORE-010,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,160.368,146.056,14.312,9.8,0,True
+FW-010-008,STORE-010,Avocado 2-pack,Produce,recommendation_pending_approval,,0.2,113.8252,109.592,4.2332,16.4,9.232,True
+FW-010-009,STORE-010,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,208.4885,186.542,21.9465,115.6,100.844,True
+FW-010-010,STORE-010,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.0,223.884,223.884,0.0,6.8,6.8,True
+FW-010-011,STORE-010,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,229.67,229.67,0.0,119.0,119.0,True
+FW-010-012,STORE-010,Milk 1L,Dairy,recommendation_pending_approval,,0.0,258.266,258.266,0.0,15.2,15.2,True
+FW-010-013,STORE-010,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,116.1475,113.778,2.3695,143.4,137.004,True
+FW-010-014,STORE-010,Cottage Cheese 450g,Dairy,escalated,food_safety_review,,,,,,,
+FW-010-015,STORE-010,Hummus 250g,Deli,recommendation_pending_approval,,0.0,220.0,220.0,0.0,0,0,True
+FW-010-016,STORE-010,Guacamole 200g,Deli,recommendation_pending_approval,,0.2,327.245,284.008,43.237,35.8,16.12,True
+FW-010-017,STORE-010,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,146.1658,135.04,11.1258,97.2,89.512,True
+FW-010-018,STORE-010,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,484.272,479.256,5.016,15.2,0,True
+FW-010-019,STORE-010,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,325.8882,241.956,83.9322,106.6,90.9,True
+FW-010-020,STORE-010,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,119.428,89.374,30.054,71.4,56.128,True
+FW-010-021,STORE-010,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.0,453.15,453.15,0.0,0,0,True
+FW-010-022,STORE-010,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,197.3949,185.692,11.7029,47.2,23.202,True
+FW-010-023,STORE-010,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,298.4424,285.552,12.8904,79.2,59.936,True
+FW-010-024,STORE-010,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.2,93.4281,76.692,16.7361,52.7,44.174,True
+FW-010-025,STORE-010,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,117.5523,114.028,3.5243,58.6,52.012,True
+FW-010-026,STORE-010,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,220.6565,196.472,24.1845,44.2,29.152,True
+FW-010-027,STORE-010,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,255.7586,229.094,26.6646,94.6,84.898,True
+FW-010-028,STORE-010,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,467.3185,440.08,27.2385,75.8,60.74,True
+FW-010-029,STORE-010,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,105.4331,94.77,10.6631,30.0,20.12,True
+FW-010-030,STORE-010,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,187.1198,169.676,17.4438,63.4,57.448,True
+FW-011-001,STORE-011,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,56.1,39.86,16.24,151.7,143.58,True
+FW-011-002,STORE-011,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.0,341.25,341.25,0.0,0,0,True
+FW-011-003,STORE-011,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.0,179.55,179.55,0.0,0,0,True
+FW-011-004,STORE-011,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,84.9138,72.046,12.8678,124.4,116.036,True
+FW-011-005,STORE-011,Raspberries 170g,Produce,recommendation_pending_approval,,0.0,659.534,659.534,0.0,23.8,23.8,True
+FW-011-006,STORE-011,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.2,214.0167,183.047,30.9697,19.9,3.049,True
+FW-011-007,STORE-011,Spring Mix 142g,Produce,recommendation_pending_approval,,0.0,140.67,140.67,0.0,0,0,True
+FW-011-008,STORE-011,Avocado 2-pack,Produce,recommendation_pending_approval,,0.0,482.3,482.3,0.0,0,0,True
+FW-011-009,STORE-011,Fresh Mango 2-pack,Produce,escalated,food_safety_review,,,,,,,
+FW-011-010,STORE-011,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,122.7708,96.267,26.5038,20.9,3.705,True
+FW-011-011,STORE-011,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,56.22,56.22,0.0,79.0,79.0,True
+FW-011-012,STORE-011,Milk 1L,Dairy,recommendation_pending_approval,,0.0,381.93,381.93,0.0,0,0,True
+FW-011-013,STORE-011,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,17.7874,16.699,1.0884,146.7,143.762,True
+FW-011-014,STORE-011,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,92.2577,89.752,2.5057,86.8,80.266,True
+FW-011-015,STORE-011,Hummus 250g,Deli,recommendation_pending_approval,,0.0,214.5,214.5,0.0,0,0,True
+FW-011-016,STORE-011,Guacamole 200g,Deli,recommendation_pending_approval,,0.2,371.032,345.664,25.368,18.4,0,True
+FW-011-017,STORE-011,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,88.22,80.1,8.12,103.9,98.289,True
+FW-011-018,STORE-011,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,191.9589,147.204,44.7549,123.3,109.935,True
+FW-011-019,STORE-011,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,58.4672,19.976,38.4912,131.6,124.4,True
+FW-011-020,STORE-011,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.0,253.12,253.12,0.0,0,0,True
+FW-011-021,STORE-011,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.0,381.48,381.48,0.0,14.7,14.7,True
+FW-011-022,STORE-011,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,501.5065,472.734,28.7725,84.9,25.899,True
+FW-011-023,STORE-011,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,104.6503,98.074,6.5763,143.9,134.072,True
+FW-011-024,STORE-011,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.2,506.984,499.526,7.458,25.6,0,True
+FW-011-025,STORE-011,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,27.0708,24.962,2.1088,133.4,129.458,True
+FW-011-026,STORE-011,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,554.8437,495.726,59.1177,94.6,57.816,True
+FW-011-027,STORE-011,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,67.7104,61.271,6.4394,16.9,14.557,True
+FW-011-028,STORE-011,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,85.8225,76.11,9.7125,122.1,116.73,True
+FW-011-029,STORE-011,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,40.4283,32.718,7.7103,67.6,60.456,True
+FW-011-030,STORE-011,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,110.3285,96.636,13.6925,82.4,77.728,True
+FW-012-001,STORE-012,Fresh Strawberry 250g,Produce,escalated,food_safety_review,,,,,,,
+FW-012-002,STORE-012,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.0,769.35,769.35,0.0,4.0,4.0,True
+FW-012-003,STORE-012,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.0,439.245,439.245,0.0,14.1,14.1,True
+FW-012-004,STORE-012,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,109.2788,96.568,12.7108,76.7,68.438,True
+FW-012-005,STORE-012,Raspberries 170g,Produce,recommendation_pending_approval,,0.2,253.056,251.352,1.704,9.4,0,True
+FW-012-006,STORE-012,Organic Baby Spinach 142g,Produce,escalated,food_safety_review,,,,,,,
+FW-012-007,STORE-012,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,178.8039,144.707,34.0969,127.1,109.94,True
+FW-012-008,STORE-012,Avocado 2-pack,Produce,recommendation_pending_approval,,0.2,137.6,131.614,5.986,78.8,68.664,True
+FW-012-009,STORE-012,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,184.3287,165.214,19.1147,95.2,82.348,True
+FW-012-010,STORE-012,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.2,174.672,148.578,26.094,10.6,0,True
+FW-012-011,STORE-012,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,619.85,619.85,0.0,0,0,True
+FW-012-012,STORE-012,Milk 1L,Dairy,recommendation_pending_approval,,0.0,140.488,140.488,0.0,37.6,37.6,True
+FW-012-013,STORE-012,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,286.8591,282.91,3.9491,27.0,16.34,True
+FW-012-014,STORE-012,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,81.0172,78.936,2.0812,59.9,54.473,True
+FW-012-015,STORE-012,Hummus 250g,Deli,recommendation_pending_approval,,0.2,153.6265,134.044,19.5825,141.8,129.128,True
+FW-012-016,STORE-012,Guacamole 200g,Deli,recommendation_pending_approval,,0.0,272.832,272.832,0.0,7.2,7.2,True
+FW-012-017,STORE-012,Turkey Slices 200g,Deli,escalated,food_safety_review,,,,,,,
+FW-012-018,STORE-012,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,217.1647,173.766,43.3987,78.2,65.24,True
+FW-012-019,STORE-012,Sushi Combo 8pc,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-012-020,STORE-012,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,-8.4169,-20.004,11.5871,91.6,85.712,True
+FW-012-021,STORE-012,Fresh Croissant 2pc,Bakery,escalated,food_safety_review,,,,,,,
+FW-012-022,STORE-012,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.0,223.92,223.92,0.0,0,0,True
+FW-012-023,STORE-012,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,125.9106,118.716,7.1946,132.6,121.848,True
+FW-012-024,STORE-012,Blueberry Muffin 2pc,Bakery,escalated,food_safety_review,,,,,,,
+FW-012-025,STORE-012,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,132.2268,128.558,3.6688,38.6,31.742,True
+FW-012-026,STORE-012,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,5.2536,-7.938,13.1916,124.2,115.992,True
+FW-012-027,STORE-012,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,104.0454,92.527,11.5184,47.3,43.109,True
+FW-012-028,STORE-012,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,419.7826,395.04,24.7426,74.4,60.72,True
+FW-012-029,STORE-012,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.0,425.67,425.67,0.0,2.0,2.0,True
+FW-012-030,STORE-012,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,260.0359,240.904,19.1319,20.6,14.072,True
+FW-013-001,STORE-013,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,333.3,289.78,43.52,40.6,18.84,True
+FW-013-002,STORE-013,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.2,71.4938,58.275,13.2188,108.5,100.275,True
+FW-013-003,STORE-013,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,285.566,272.94,12.626,29.2,16.36,True
+FW-013-004,STORE-013,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,280.1562,251.596,28.5602,109.4,90.836,True
+FW-013-005,STORE-013,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,98.0764,72.576,25.5004,137.7,117.045,True
+FW-013-006,STORE-013,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.2,158.4143,127.52,30.8943,120.0,103.19,True
+FW-013-007,STORE-013,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,235.4374,195.141,40.2964,111.3,91.02,True
+FW-013-008,STORE-013,Avocado 2-pack,Produce,escalated,food_safety_review,,,,,,,
+FW-013-009,STORE-013,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,154.6875,138.708,15.9795,78.4,67.656,True
+FW-013-010,STORE-013,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,110.4769,74.748,35.7289,104.6,81.42,True
+FW-013-011,STORE-013,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,181.906,181.906,0.0,114.2,114.2,True
+FW-013-012,STORE-013,Milk 1L,Dairy,recommendation_pending_approval,,0.0,362.877,362.877,0.0,6.9,6.9,True
+FW-013-013,STORE-013,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.0,172.56,172.56,0.0,0,0,True
+FW-013-014,STORE-013,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,81.1612,78.552,2.6092,131.8,124.996,True
+FW-013-015,STORE-013,Hummus 250g,Deli,recommendation_pending_approval,,0.2,80.0306,71.352,8.6786,34.4,28.784,True
+FW-013-016,STORE-013,Guacamole 200g,Deli,recommendation_pending_approval,,0.0,272.148,272.148,0.0,1.8,1.8,True
+FW-013-017,STORE-013,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,482.1993,454.34,27.8593,35.9,16.649,True
+FW-013-018,STORE-013,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,41.1806,28.824,12.3566,49.8,46.11,True
+FW-013-019,STORE-013,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,174.6228,132.924,41.6988,41.4,33.6,True
+FW-013-020,STORE-013,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,284.3257,224.942,59.3837,84.2,54.024,True
+FW-013-021,STORE-013,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.2,298.0765,268.58,29.4965,67.6,45.76,True
+FW-013-022,STORE-013,Sourdough Loaf 600g,Bakery,escalated,food_safety_review,,,,,,,
+FW-013-023,STORE-013,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,42.0253,38.428,3.5973,111.8,106.424,True
+FW-013-024,STORE-013,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.0,324.458,324.458,0.0,9.8,9.8,True
+FW-013-025,STORE-013,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,132.7271,128.755,3.9721,65.5,58.075,True
+FW-013-026,STORE-013,Fresh Salmon 250g,Seafood,escalated,food_safety_review,,,,,,,
+FW-013-027,STORE-013,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,206.4236,184.838,21.5856,77.2,69.346,True
+FW-013-028,STORE-013,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.0,331.65,331.65,0.0,0,0,True
+FW-013-029,STORE-013,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.2,493.0549,450.156,42.8989,38.2,20.248,True
+FW-013-030,STORE-013,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,42.6132,30.984,11.6292,115.6,111.632,True
+FW-014-001,STORE-014,Fresh Strawberry 250g,Produce,escalated,food_safety_review,,,,,,,
+FW-014-002,STORE-014,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.0,824.25,824.25,0.0,0,0,True
+FW-014-003,STORE-014,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,341.023,325.27,15.753,74.6,58.58,True
+FW-014-004,STORE-014,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,294.3106,268.052,26.2586,33.8,16.732,True
+FW-014-005,STORE-014,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,186.8812,150.572,36.3092,123.4,93.99,True
+FW-014-006,STORE-014,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.2,184.2126,154.976,29.2366,51.2,35.292,True
+FW-014-007,STORE-014,Spring Mix 142g,Produce,recommendation_pending_approval,,0.0,151.09,151.09,0.0,0,0,True
+FW-014-008,STORE-014,Avocado 2-pack,Produce,escalated,food_safety_review,,,,,,,
+FW-014-009,STORE-014,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,162.0573,143.954,18.1033,115.2,103.028,True
+FW-014-010,STORE-014,Cut Pineapple 300g,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-014-011,STORE-014,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,195.698,195.698,0.0,100.6,100.6,True
+FW-014-012,STORE-014,Milk 1L,Dairy,recommendation_pending_approval,,0.0,399.49,399.49,0.0,0,0,True
+FW-014-013,STORE-014,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,95.1896,93.032,2.1576,154.6,148.776,True
+FW-014-014,STORE-014,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,90.4873,88.52,1.9673,18.0,12.87,True
+FW-014-015,STORE-014,Hummus 250g,Deli,recommendation_pending_approval,,0.2,261.9028,233.308,28.5948,117.6,99.096,True
+FW-014-016,STORE-014,Guacamole 200g,Deli,recommendation_pending_approval,,0.4,388.8676,335.416,53.4516,67.6,16.864,True
+FW-014-017,STORE-014,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,164.918,151.28,13.638,144.6,135.176,True
+FW-014-018,STORE-014,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,151.2457,118.998,32.2477,71.6,61.97,True
+FW-014-019,STORE-014,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,295.625,228.8,66.825,52.0,39.5,True
+FW-014-020,STORE-014,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,212.2441,159.016,53.2281,125.6,98.552,True
+FW-014-021,STORE-014,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.2,352.6171,318.11,34.5071,70.0,44.45,True
+FW-014-022,STORE-014,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.0,267.46,267.46,0.0,0,0,True
+FW-014-023,STORE-014,Whole Wheat Bread 500g,Bakery,escalated,food_safety_review,,,,,,,
+FW-014-024,STORE-014,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.0,478.814,478.814,0.0,18.4,18.4,True
+FW-014-025,STORE-014,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,155.5363,150.972,4.5643,68.4,59.868,True
+FW-014-026,STORE-014,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,371.4287,326.724,44.7047,113.4,85.584,True
+FW-014-027,STORE-014,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,383.8452,347.204,36.6412,97.6,84.268,True
+FW-014-028,STORE-014,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,289.5008,270.13,19.3708,104.3,93.59,True
+FW-014-029,STORE-014,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,322.8525,293.652,29.2005,38.4,11.344,True
+FW-014-030,STORE-014,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,217.6501,195.986,21.6641,91.9,84.508,True
+FW-015-001,STORE-015,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,408.0,355.2,52.8,42.0,15.6,True
+FW-015-002,STORE-015,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.2,259.8975,230.31,29.5875,76.4,57.99,True
+FW-015-003,STORE-015,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,332.443,317.87,14.573,26.6,11.78,True
+FW-015-004,STORE-015,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,124.2204,111.248,12.9724,55.2,46.768,True
+FW-015-005,STORE-015,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,11.9779,-3.868,15.8459,160.9,148.065,True
+FW-015-006,STORE-015,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.2,282.7612,237.55,45.2112,83.0,58.4,True
+FW-015-007,STORE-015,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,139.1987,114.242,24.9567,79.6,67.04,True
+FW-015-008,STORE-015,Avocado 2-pack,Produce,recommendation_pending_approval,,0.0,300.3,300.3,0.0,0,0,True
+FW-015-009,STORE-015,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,184.8008,165.231,19.5698,105.3,92.142,True
+FW-015-010,STORE-015,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,110.8518,72.78,38.0718,121.0,96.3,True
+FW-015-011,STORE-015,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,605.087,605.087,0.0,11.9,11.9,True
+FW-015-012,STORE-015,Milk 1L,Dairy,recommendation_pending_approval,,0.0,197.936,197.936,0.0,58.2,58.2,True
+FW-015-013,STORE-015,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,205.9244,202.688,3.2364,88.4,79.664,True
+FW-015-014,STORE-015,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,126.3518,123.432,2.9198,48.8,41.186,True
+FW-015-015,STORE-015,Hummus 250g,Deli,recommendation_pending_approval,,0.0,346.5,346.5,0.0,0,0,True
+FW-015-016,STORE-015,Guacamole 200g,Deli,recommendation_pending_approval,,0.4,100.4443,84.692,15.7523,45.2,30.248,True
+FW-015-017,STORE-015,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,251.7482,236.54,15.2082,40.1,29.591,True
+FW-015-018,STORE-015,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,110.9303,78.984,31.9463,122.8,113.26,True
+FW-015-019,STORE-015,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,-26.6321,-48.818,22.1859,130.7,126.55,True
+FW-015-020,STORE-015,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,401.3513,320.966,80.3853,94.6,53.752,True
+FW-015-021,STORE-015,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.2,119.0673,103.09,15.9773,135.2,123.37,True
+FW-015-022,STORE-015,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,138.1865,128.284,9.9025,95.4,75.094,True
+FW-015-023,STORE-015,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.0,248.04,248.04,0.0,0,0,True
+FW-015-024,STORE-015,Blueberry Muffin 2pc,Bakery,escalated,food_safety_review,,,,,,,
+FW-015-025,STORE-015,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,70.0259,67.166,2.8599,105.2,99.854,True
+FW-015-026,STORE-015,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.0,678.82,678.82,0.0,12.5,12.5,True
+FW-015-027,STORE-015,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,19.5869,8.522,11.0649,125.8,121.774,True
+FW-015-028,STORE-015,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,263.1821,246.47,16.7121,74.2,64.96,True
+FW-015-029,STORE-015,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,314.7357,284.961,29.7747,57.7,30.112,True
+FW-015-030,STORE-015,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.0,349.38,349.38,0.0,0,0,True
+FW-016-001,STORE-016,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,212.4,184.24,28.16,32.8,18.72,True
+FW-016-002,STORE-016,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.0,643.05,643.05,0.0,22.0,22.0,True
+FW-016-003,STORE-016,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,174.371,164.99,9.381,116.2,106.66,True
+FW-016-004,STORE-016,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,328.3723,298.766,29.6063,44.4,25.156,True
+FW-016-005,STORE-016,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,71.4007,48.104,23.2967,153.8,134.93,True
+FW-016-006,STORE-016,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.2,225.9307,188.104,37.8267,88.8,68.218,True
+FW-016-007,STORE-016,Spring Mix 142g,Produce,recommendation_pending_approval,,0.0,390.75,390.75,0.0,0,0,True
+FW-016-008,STORE-016,Avocado 2-pack,Produce,recommendation_pending_approval,,0.2,234.0476,225.267,8.7806,38.9,24.032,True
+FW-016-009,STORE-016,Fresh Mango 2-pack,Produce,escalated,food_safety_review,,,,,,,
+FW-016-010,STORE-016,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,424.2215,331.092,93.1295,83.4,22.98,True
+FW-016-011,STORE-016,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,323.822,323.822,0.0,7.4,7.4,True
+FW-016-012,STORE-016,Milk 1L,Dairy,recommendation_pending_approval,,0.0,102.204,102.204,0.0,92.8,92.8,True
+FW-016-013,STORE-016,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,220.1854,216.689,3.4964,100.7,91.262,True
+FW-016-014,STORE-016,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.0,270.0,270.0,0.0,0,0,True
+FW-016-015,STORE-016,Hummus 250g,Deli,recommendation_pending_approval,,0.2,243.7628,219.396,24.3668,51.2,35.432,True
+FW-016-016,STORE-016,Guacamole 200g,Deli,escalated,food_safety_review,,,,,,,
+FW-016-017,STORE-016,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,8.3348,3.4,4.9348,144.0,140.59,True
+FW-016-018,STORE-016,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,76.7534,50.232,26.5214,122.4,114.48,True
+FW-016-019,STORE-016,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,484.6655,368.39,116.2755,117.5,95.75,True
+FW-016-020,STORE-016,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,-10.9669,-22.554,11.5871,94.6,88.712,True
+FW-016-021,STORE-016,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.0,310.05,310.05,0.0,0,0,True
+FW-016-022,STORE-016,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,84.0404,76.25,7.7904,122.5,106.525,True
+FW-016-023,STORE-016,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,255.3163,243.7,11.6163,101.0,83.64,True
+FW-016-024,STORE-016,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.2,362.757,306.118,56.639,83.3,54.446,True
+FW-016-025,STORE-016,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,89.9297,86.232,3.6977,137.4,130.488,True
+FW-016-026,STORE-016,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,337.9378,300.806,37.1318,68.6,45.496,True
+FW-016-027,STORE-016,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,26.7537,15.326,11.4277,123.4,119.242,True
+FW-016-028,STORE-016,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,296.5951,277.17,19.4251,97.2,86.46,True
+FW-016-029,STORE-016,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,212.9209,189.462,23.4589,90.4,68.664,True
+FW-016-030,STORE-016,Beef Stir Fry 400g,Meat,escalated,food_safety_review,,,,,,,
+FW-017-001,STORE-017,Fresh Strawberry 250g,Produce,escalated,food_safety_review,,,,,,,
+FW-017-002,STORE-017,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.2,190.92,171.12,19.8,22.8,10.48,True
+FW-017-003,STORE-017,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,166.57,158.9,7.67,35.0,27.2,True
+FW-017-004,STORE-017,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,29.5867,22.682,6.9047,95.8,91.312,True
+FW-017-005,STORE-017,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,177.6697,150.91,26.7597,29.5,7.825,True
+FW-017-006,STORE-017,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.0,250.16,250.16,0.0,0,0,True
+FW-017-007,STORE-017,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,322.3406,274.891,47.4496,58.3,34.42,True
+FW-017-008,STORE-017,Avocado 2-pack,Produce,recommendation_pending_approval,,0.2,135.5936,129.591,6.0026,84.7,74.536,True
+FW-017-009,STORE-017,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,138.682,125.332,13.35,46.6,37.624,True
+FW-017-010,STORE-017,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,123.2149,90.561,32.6539,64.7,43.515,True
+FW-017-011,STORE-017,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,591.28,591.28,0.0,61.0,61.0,True
+FW-017-012,STORE-017,Milk 1L,Dairy,recommendation_pending_approval,,0.0,645.33,645.33,0.0,0,0,True
+FW-017-013,STORE-017,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,337.1876,332.622,4.5656,18.6,6.276,True
+FW-017-014,STORE-017,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,105.0737,102.216,2.8577,99.4,91.948,True
+FW-017-015,STORE-017,Hummus 250g,Deli,recommendation_pending_approval,,0.2,53.3301,42.76,10.5701,147.0,140.16,True
+FW-017-016,STORE-017,Guacamole 200g,Deli,recommendation_pending_approval,,0.4,146.7191,126.896,19.8231,20.6,1.784,True
+FW-017-017,STORE-017,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,444.8847,417.16,27.7247,98.2,79.042,True
+FW-017-018,STORE-017,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.0,193.68,193.68,0.0,0,0,True
+FW-017-019,STORE-017,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,235.092,227.216,7.876,5.6,0,True
+FW-017-020,STORE-017,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,401.052,317.951,83.101,114.1,71.872,True
+FW-017-021,STORE-017,Fresh Croissant 2pc,Bakery,escalated,food_safety_review,,,,,,,
+FW-017-022,STORE-017,Sourdough Loaf 600g,Bakery,escalated,food_safety_review,,,,,,,
+FW-017-023,STORE-017,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,219.6622,210.95,8.7122,14.5,1.48,True
+FW-017-024,STORE-017,Blueberry Muffin 2pc,Bakery,escalated,food_safety_review,,,,,,,
+FW-017-025,STORE-017,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,55.8591,54.068,1.7911,38.6,35.252,True
+FW-017-026,STORE-017,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,706.5015,639.078,67.4235,43.8,1.848,True
+FW-017-027,STORE-017,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,358.6763,328.928,29.7483,32.2,21.376,True
+FW-017-028,STORE-017,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,379.177,357.69,21.487,47.4,35.52,True
+FW-017-029,STORE-017,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,253.2789,229.656,23.6229,41.2,19.312,True
+FW-017-030,STORE-017,Beef Stir Fry 400g,Meat,escalated,food_safety_review,,,,,,,
+FW-018-001,STORE-018,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,469.8,406.28,63.52,92.6,60.84,True
+FW-018-002,STORE-018,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.2,201.1987,179.655,21.5437,35.7,22.295,True
+FW-018-003,STORE-018,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,198.633,189.37,9.263,48.6,39.18,True
+FW-018-004,STORE-018,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,101.7822,92.576,9.2062,14.4,8.416,True
+FW-018-005,STORE-018,Raspberries 170g,Produce,recommendation_pending_approval,,0.2,268.872,237.69,31.182,14.0,0,True
+FW-018-006,STORE-018,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.2,100.878,80.759,20.119,82.3,71.353,True
+FW-018-007,STORE-018,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,154.4186,128.826,25.5926,62.8,49.92,True
+FW-018-008,STORE-018,Avocado 2-pack,Produce,recommendation_pending_approval,,0.2,382.0981,367.563,14.5351,77.1,52.488,True
+FW-018-009,STORE-018,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.0,275.87,275.87,0.0,0,0,True
+FW-018-010,STORE-018,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.0,319.8,319.8,0.0,0,0,True
+FW-018-011,STORE-018,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,290.848,290.848,0.0,34.6,34.6,True
+FW-018-012,STORE-018,Milk 1L,Dairy,recommendation_pending_approval,,0.0,373.26,373.26,0.0,78.0,78.0,True
+FW-018-013,STORE-018,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,345.5013,340.3,5.2013,109.0,94.96,True
+FW-018-014,STORE-018,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,167.3072,163.352,3.9552,76.8,66.486,True
+FW-018-015,STORE-018,Hummus 250g,Deli,recommendation_pending_approval,,0.2,266.866,241.164,25.702,30.8,14.168,True
+FW-018-016,STORE-018,Guacamole 200g,Deli,recommendation_pending_approval,,0.4,310.473,265.34,45.133,89.0,46.16,True
+FW-018-017,STORE-018,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,148.5183,138.2,10.3183,67.0,59.87,True
+FW-018-018,STORE-018,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,307.3319,256.248,51.0839,23.1,7.845,True
+FW-018-019,STORE-018,Sushi Combo 8pc,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-018-020,STORE-018,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,265.3639,212.86,52.5039,58.0,31.32,True
+FW-018-021,STORE-018,Fresh Croissant 2pc,Bakery,escalated,food_safety_review,,,,,,,
+FW-018-022,STORE-018,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,255.4305,239.088,16.3425,104.8,71.288,True
+FW-018-023,STORE-018,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,57.284,52.6,4.684,140.0,133.0,True
+FW-018-024,STORE-018,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.2,154.8481,126.982,27.8661,89.2,75.004,True
+FW-018-025,STORE-018,Bagels 4-pack,Bakery,escalated,food_safety_review,,,,,,,
+FW-018-026,STORE-018,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,321.1306,290.106,31.0246,23.6,4.296,True
+FW-018-027,STORE-018,Cod Fillet 250g,Seafood,escalated,food_safety_review,,,,,,,
+FW-018-028,STORE-018,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,4.3194,-3.06,7.3794,164.4,160.32,True
+FW-018-029,STORE-018,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,518.6895,472.428,46.2615,51.6,8.736,True
+FW-018-030,STORE-018,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,704.2695,647.624,56.6455,119.6,100.272,True
+FW-019-001,STORE-019,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,437.6,377.76,59.84,97.2,67.28,True
+FW-019-002,STORE-019,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.2,196.3463,169.965,26.3813,127.1,110.685,True
+FW-019-003,STORE-019,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,698.25,676.475,21.775,29.5,0,True
+FW-019-004,STORE-019,Blueberries 170g,Produce,recommendation_pending_approval,,0.0,271.33,271.33,0.0,5.0,5.0,True
+FW-019-005,STORE-019,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,63.935,51.762,12.173,39.4,29.54,True
+FW-019-006,STORE-019,Organic Baby Spinach 142g,Produce,recommendation_pending_approval,,0.0,184.08,184.08,0.0,0,0,True
+FW-019-007,STORE-019,Spring Mix 142g,Produce,recommendation_pending_approval,,0.2,25.0742,11.801,13.2732,121.3,114.62,True
+FW-019-008,STORE-019,Avocado 2-pack,Produce,recommendation_pending_approval,,0.2,401.0458,386.428,14.6178,37.6,12.848,True
+FW-019-009,STORE-019,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,118.0742,105.685,12.3892,64.5,56.17,True
+FW-019-010,STORE-019,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,195.3484,152.298,43.0504,39.6,11.67,True
+FW-019-011,STORE-019,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,161.754,161.754,0.0,87.8,87.8,True
+FW-019-012,STORE-019,Milk 1L,Dairy,recommendation_pending_approval,,0.0,250.23,250.23,0.0,0,0,True
+FW-019-013,STORE-019,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,293.9939,289.698,4.2959,70.4,58.804,True
+FW-019-014,STORE-019,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.2,22.498,21.328,1.17,97.7,94.649,True
+FW-019-015,STORE-019,Hummus 250g,Deli,recommendation_pending_approval,,0.0,445.5,445.5,0.0,0,0,True
+FW-019-016,STORE-019,Guacamole 200g,Deli,escalated,food_safety_review,,,,,,,
+FW-019-017,STORE-019,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.0,171.88,171.88,0.0,1.4,1.4,True
+FW-019-018,STORE-019,Chicken Salad 250g,Prepared Foods,recommendation_pending_approval,,0.2,100.8285,76.266,24.5625,73.7,66.365,True
+FW-019-019,STORE-019,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,533.1348,427.284,105.8508,23.4,3.6,True
+FW-019-020,STORE-019,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,330.372,275.787,54.585,29.7,0,True
+FW-019-021,STORE-019,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.0,219.42,219.42,0.0,0,0,True
+FW-019-022,STORE-019,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,139.93,129.612,10.318,107.2,86.042,True
+FW-019-023,STORE-019,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.0,145.08,145.08,0.0,0,0,True
+FW-019-024,STORE-019,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.2,302.7793,253.148,49.6313,103.8,78.516,True
+FW-019-025,STORE-019,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.2,195.5658,190.106,5.4598,60.2,49.994,True
+FW-019-026,STORE-019,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,313.7529,282.484,31.2689,32.4,12.944,True
+FW-019-027,STORE-019,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.2,338.0106,305.36,32.6506,91.0,79.12,True
+FW-019-028,STORE-019,Chicken Breast 500g,Meat,escalated,food_safety_review,,,,,,,
+FW-019-029,STORE-019,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.4,461.1642,419.496,41.6682,54.2,15.592,True
+FW-019-030,STORE-019,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,141.0329,120.588,20.4449,144.2,137.224,True
+FW-020-001,STORE-020,Fresh Strawberry 250g,Produce,recommendation_pending_approval,,0.2,113.6,95.36,18.24,69.2,60.08,True
+FW-020-002,STORE-020,Fresh Salad Box,Prepared Foods,recommendation_pending_approval,,0.0,157.5,157.5,0.0,0,0,True
+FW-020-003,STORE-020,Yogurt 4-pack,Dairy,recommendation_pending_approval,,0.2,221.854,212.06,9.794,21.8,11.84,True
+FW-020-004,STORE-020,Blueberries 170g,Produce,recommendation_pending_approval,,0.2,56.5171,47.154,9.3631,100.1,94.014,True
+FW-020-005,STORE-020,Raspberries 170g,Produce,recommendation_pending_approval,,0.4,136.188,115.2,20.988,28.0,11.0,True
+FW-020-006,STORE-020,Organic Baby Spinach 142g,Produce,escalated,food_safety_review,,,,,,,
+FW-020-007,STORE-020,Spring Mix 142g,Produce,recommendation_pending_approval,,0.0,422.01,422.01,0.0,0,0,True
+FW-020-008,STORE-020,Avocado 2-pack,Produce,recommendation_pending_approval,,0.2,121.2953,116.781,4.5143,17.7,10.056,True
+FW-020-009,STORE-020,Fresh Mango 2-pack,Produce,recommendation_pending_approval,,0.2,193.983,174.666,19.317,80.8,67.812,True
+FW-020-010,STORE-020,Cut Pineapple 300g,Prepared Foods,recommendation_pending_approval,,0.4,152.0101,116.574,35.4361,44.8,21.81,True
+FW-020-011,STORE-020,Greek Yogurt 500g,Dairy,recommendation_pending_approval,,0.0,93.076,93.076,0.0,135.2,135.2,True
+FW-020-012,STORE-020,Milk 1L,Dairy,recommendation_pending_approval,,0.0,118.53,118.53,0.0,0,0,True
+FW-020-013,STORE-020,Fresh Mozzarella 225g,Dairy,recommendation_pending_approval,,0.2,159.5369,157.389,2.1479,6.7,0.902,True
+FW-020-014,STORE-020,Cottage Cheese 450g,Dairy,recommendation_pending_approval,,0.0,175.0,175.0,0.0,0,0,True
+FW-020-015,STORE-020,Hummus 250g,Deli,recommendation_pending_approval,,0.0,154.0,154.0,0.0,0,0,True
+FW-020-016,STORE-020,Guacamole 200g,Deli,recommendation_pending_approval,,0.4,147.599,124.944,22.655,59.4,37.896,True
+FW-020-017,STORE-020,Turkey Slices 200g,Deli,recommendation_pending_approval,,0.2,131.5952,123.52,8.0752,25.0,19.42,True
+FW-020-018,STORE-020,Chicken Salad 250g,Prepared Foods,escalated,food_safety_review,,,,,,,
+FW-020-019,STORE-020,Sushi Combo 8pc,Prepared Foods,recommendation_pending_approval,,0.2,29.7726,2.508,27.2646,103.8,98.7,True
+FW-020-020,STORE-020,Ready Meal Pasta 350g,Prepared Foods,recommendation_pending_approval,,0.4,68.6586,36.07,32.5886,149.0,132.44,True
+FW-020-021,STORE-020,Fresh Croissant 2pc,Bakery,recommendation_pending_approval,,0.0,262.35,262.35,0.0,0,0,True
+FW-020-022,STORE-020,Sourdough Loaf 600g,Bakery,recommendation_pending_approval,,0.4,88.1751,82.012,6.1631,55.2,42.562,True
+FW-020-023,STORE-020,Whole Wheat Bread 500g,Bakery,recommendation_pending_approval,,0.2,159.0522,152.326,6.7262,34.1,24.048,True
+FW-020-024,STORE-020,Blueberry Muffin 2pc,Bakery,recommendation_pending_approval,,0.0,212.1,212.1,0.0,0,0,True
+FW-020-025,STORE-020,Bagels 4-pack,Bakery,recommendation_pending_approval,,0.0,237.14,237.14,0.0,8.0,8.0,True
+FW-020-026,STORE-020,Fresh Salmon 250g,Seafood,recommendation_pending_approval,,0.4,-42.3031,-51.586,9.2829,127.4,121.624,True
+FW-020-027,STORE-020,Cod Fillet 250g,Seafood,recommendation_pending_approval,,0.0,462.42,462.42,0.0,0,0,True
+FW-020-028,STORE-020,Chicken Breast 500g,Meat,recommendation_pending_approval,,0.2,303.2647,283.08,20.1847,106.8,95.64,True
+FW-020-029,STORE-020,Ground Turkey 500g,Meat,recommendation_pending_approval,,0.2,232.776,213.114,19.662,8.8,0.572,True
+FW-020-030,STORE-020,Beef Stir Fry 400g,Meat,recommendation_pending_approval,,0.2,256.05,254.606,1.444,4.9,0,True

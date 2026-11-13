@@ -1,0 +1,24 @@
+{
+  "frozen_date": "2026-11-01",
+  "data_provenance": "ENTIRELY SYNTHETIC - scenario analysis only",
+  "inventory_rows": 603,
+  "store_count": 20,
+  "unique_products": 30,
+  "statuses": {
+    "recommendation_pending_approval": 538,
+    "escalated": 65
+  },
+  "escalation_reasons": {
+    "food_safety_review": 65
+  },
+  "independent_verification_failures": 0,
+  "eligible_decisions": 538,
+  "recommendations_better_than_no_discount": 396,
+  "baseline_expected_contribution_usd": 124780.47,
+  "recommended_expected_contribution_usd": 134436.84,
+  "modeled_contribution_difference_usd": 9656.37,
+  "baseline_expected_unsold_units": 31981.5,
+  "recommended_expected_unsold_units": 25818.73,
+  "modeled_unsold_difference_units": -6162.77,
+  "comparison_scope": "Only lots passing policy/food-safety checks and having a recommendation; no real-world measured savings"
+}

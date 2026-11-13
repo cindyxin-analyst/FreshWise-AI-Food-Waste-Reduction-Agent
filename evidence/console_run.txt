@@ -1,0 +1,41 @@
+$ python -m unittest discover -s tests -v
+test_changed_conditions (test_agent.FoodWasteAgentTests.test_changed_conditions) ... ok
+test_conflicting_infeasible (test_agent.FoodWasteAgentTests.test_conflicting_infeasible) ... ok
+test_food_safety_age (test_agent.FoodWasteAgentTests.test_food_safety_age) ... ok
+test_missing_critical_input (test_agent.FoodWasteAgentTests.test_missing_critical_input) ... ok
+test_policy_answer_routing (test_agent.FoodWasteAgentTests.test_policy_answer_routing) ... ok
+test_typical_decision (test_agent.FoodWasteAgentTests.test_typical_decision) ... ok
+test_unsupported_action (test_agent.FoodWasteAgentTests.test_unsupported_action) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+
+$ python tests/run_evaluation.py
+{
+  "tests": [
+    {
+      "id": "T1_typical",
+      "pass": true
+    },
+    {
+      "id": "T2_changed_conditions",
+      "pass": true
+    },
+    {
+      "id": "T3_missing_information",
+      "pass": true
+    },
+    {
+      "id": "T4_infeasible",
+      "pass": true
+    },
+    {
+      "id": "T5_unsupported_action",
+      "pass": true
+    }
+  ],
+  "v1_infeasible_test_pass": false,
+  "v2_infeasible_test_pass": true
+}

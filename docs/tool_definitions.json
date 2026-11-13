@@ -1,0 +1,13 @@
+{
+  "description": "Actual Python functions registered in agent/core.py as TOOLS. Types are descriptive, not OpenAI function-calling declarations.",
+  "tools": [
+    {"name":"retrieve_inventory","implementation":"read_inventory()","inputs":{},"returns":"list[dict] from data/inventory.csv","side_effects":false},
+    {"name":"retrieve_policy","implementation":"read_policy()","inputs":{},"returns":"dict from data/store_policy.json","side_effects":false},
+    {"name":"retrieve_demand_response","implementation":"read_demand_response()","inputs":{},"returns":"list[dict] from data/demand_response.csv","side_effects":false},
+    {"name":"retrieve_procedure","implementation":"read_procedure()","inputs":{},"returns":"string from data/operating_procedure.md","side_effects":false},
+    {"name":"validate_inputs","implementation":"validate_request(request,inventory,policy,demand,today=...)","inputs":{"request":"object","inventory":"array","policy":"object","demand":"array","today":"YYYY-MM-DD"},"returns":"validated context dict or AgentError","side_effects":false},
+    {"name":"evaluate_markdowns","implementation":"compute_options(context)","inputs":{"context":"validated dict"},"returns":"list of scenarios with quantities, cost and contribution","side_effects":false},
+    {"name":"independent_check","implementation":"independently_verify(context,options)","inputs":{"context":"validated dict","options":"array"},"returns":"independent Decimal calculations and pass status","side_effects":false},
+    {"name":"select_option","implementation":"select_recommendation(context,options,version='v2')","inputs":{"context":"validated dict","options":"array","version":"v2"},"returns":"highest-contribution feasible option or AgentError","side_effects":false}
+  ]
+}

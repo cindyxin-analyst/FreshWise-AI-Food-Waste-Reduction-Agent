@@ -1,0 +1,26 @@
+{
+  "tests": [
+    {
+      "id": "T1_typical",
+      "pass": true
+    },
+    {
+      "id": "T2_changed_conditions",
+      "pass": true
+    },
+    {
+      "id": "T3_missing_information",
+      "pass": true
+    },
+    {
+      "id": "T4_infeasible",
+      "pass": true
+    },
+    {
+      "id": "T5_unsupported_action",
+      "pass": true
+    }
+  ],
+  "v1_infeasible_test_pass": false,
+  "v2_infeasible_test_pass": true
+}

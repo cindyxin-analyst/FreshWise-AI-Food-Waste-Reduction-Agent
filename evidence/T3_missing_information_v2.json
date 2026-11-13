@@ -1,0 +1,32 @@
+{
+  "agent_version": "v2",
+  "status": "escalated",
+  "reason_code": "missing_information",
+  "message": "Please supply lot_id; do not infer a lot.",
+  "trace": [
+    {
+      "step": 1,
+      "tool": "retrieve_inventory",
+      "status": "ok",
+      "details": "603 records"
+    },
+    {
+      "step": 2,
+      "tool": "retrieve_policy",
+      "status": "ok",
+      "details": "FRESH-2026-01"
+    },
+    {
+      "step": 3,
+      "tool": "retrieve_demand_response",
+      "status": "ok",
+      "details": "90 response rows"
+    },
+    {
+      "step": 4,
+      "tool": "exception_router",
+      "status": "escalate",
+      "details": "missing_information: Please supply lot_id; do not infer a lot."
+    }
+  ]
+}

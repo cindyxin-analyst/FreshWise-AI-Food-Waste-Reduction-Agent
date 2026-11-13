@@ -1,0 +1,32 @@
+digraph FreshWise {
+  graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.3", ranksep="0.42", fontname="DejaVu Sans"];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, color="#b4c7cc", fillcolor="#eff5f5", margin="0.17,0.11"];
+  edge [color="#627c89", arrowsize=0.75];
+  request [label="User JSON request\n(intent, lot_id, constraints)",fillcolor="#e0edf5"];
+  router [label="Agent controller / intent router\nselect tools + actions",fillcolor="#d7eced"];
+  policyanswer [label="Policy explanation\nretrieve_policy + retrieve_procedure"];
+  human [label="Human escalation / approval\nNO external action",fillcolor="#fae9e5",color="#d2a69b"];
+  inventory [label="Inventory CSV"];
+  policy [label="Store policy JSON + SOP"];
+  response [label="Demand response CSV"];
+  validate [label="Validation / freshness /\nsell-by guardrails"];
+  compute [label="Calculate all discount options\nexpected sales, waste, contribution"];
+  verify [label="Independent Decimal check\n<= $0.0001 difference"];
+  constraint [label="Hard constraints + optimize\nmax expected contribution"];
+  output [label="Evidence-backed recommendation\nall options + source names + trace",fillcolor="#e2eee6"];
+  request -> router;
+  router -> policyanswer [label="explain"];
+  router -> human [label="unsupported"];
+  router -> validate [label="recommend"];
+  inventory -> validate;
+  policy -> validate;
+  response -> validate;
+  validate -> compute [label="valid"];
+  validate -> human [label="invalid"];
+  compute -> verify;
+  verify -> constraint [label="pass"];
+  verify -> human [label="fail"];
+  constraint -> human [label="infeasible"];
+  constraint -> output [label="feasible"];
+  output -> human [label="approval required",style=dashed];
+}

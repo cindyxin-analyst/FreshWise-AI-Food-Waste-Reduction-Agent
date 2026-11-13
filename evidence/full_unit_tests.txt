@@ -1,0 +1,17 @@
+test_changed_conditions (test_agent.FoodWasteAgentTests.test_changed_conditions) ... ok
+test_conflicting_infeasible (test_agent.FoodWasteAgentTests.test_conflicting_infeasible) ... ok
+test_expanded_inventory_size_and_uniqueness (test_agent.FoodWasteAgentTests.test_expanded_inventory_size_and_uniqueness) ... ok
+test_food_safety_age (test_agent.FoodWasteAgentTests.test_food_safety_age) ... ok
+test_invalid_calendar_date_is_escalated (test_agent.FoodWasteAgentTests.test_invalid_calendar_date_is_escalated) ... ok
+test_missing_critical_input (test_agent.FoodWasteAgentTests.test_missing_critical_input) ... ok
+test_policy_answer_routing (test_agent.FoodWasteAgentTests.test_policy_answer_routing) ... ok
+test_slash_separated_csv_record_date (test_agent.FoodWasteAgentTests.test_slash_separated_csv_record_date) ... ok
+test_temperature_hold_escalates (test_agent.FoodWasteAgentTests.test_temperature_hold_escalates) ... ok
+test_typical_decision (test_agent.FoodWasteAgentTests.test_typical_decision) ... ok
+test_unsupported_action (test_agent.FoodWasteAgentTests.test_unsupported_action) ... ok
+test_portfolio_all_lots_and_verified (test_portfolio.PortfolioTests.test_portfolio_all_lots_and_verified) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.154s
+
+OK

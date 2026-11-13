@@ -1,0 +1,123 @@
+{
+  "date_frozen": "2026-11-01",
+  "data_note": "All products, policies and response factors are synthetic; test executions are real",
+  "tests": [
+    {
+      "test_id": "T1_typical",
+      "input": {
+        "intent": "recommend_markdown",
+        "lot_id": "STRAW-001"
+      },
+      "expected_behavior": "recommendation_pending_approval",
+      "expected_discount": 0.2,
+      "actual_behavior": "recommendation_pending_approval",
+      "pass": true,
+      "evidence": "evidence\\T1_typical_v2.json",
+      "tool_evidence": [
+        "retrieve_inventory:ok",
+        "retrieve_policy:ok",
+        "retrieve_demand_response:ok",
+        "validate_inputs:ok",
+        "evaluate_markdowns:ok",
+        "independent_check:ok",
+        "select_option:ok",
+        "human_approval_gate:pending"
+      ],
+      "explanation": "Matches predeclared acceptance criteria"
+    },
+    {
+      "test_id": "T2_changed_conditions",
+      "input": {
+        "intent": "recommend_markdown",
+        "lot_id": "STRAW-001",
+        "demand_multiplier": 2.0
+      },
+      "expected_behavior": "recommendation_pending_approval",
+      "expected_discount": 0.0,
+      "actual_behavior": "recommendation_pending_approval",
+      "pass": true,
+      "evidence": "evidence\\T2_changed_conditions_v2.json",
+      "tool_evidence": [
+        "retrieve_inventory:ok",
+        "retrieve_policy:ok",
+        "retrieve_demand_response:ok",
+        "validate_inputs:ok",
+        "evaluate_markdowns:ok",
+        "independent_check:ok",
+        "select_option:ok",
+        "human_approval_gate:pending"
+      ],
+      "explanation": "Matches predeclared acceptance criteria"
+    },
+    {
+      "test_id": "T3_missing_information",
+      "input": {
+        "intent": "recommend_markdown"
+      },
+      "expected_behavior": "missing_information",
+      "expected_discount": null,
+      "actual_behavior": "missing_information",
+      "pass": true,
+      "evidence": "evidence\\T3_missing_information_v2.json",
+      "tool_evidence": [
+        "retrieve_inventory:ok",
+        "retrieve_policy:ok",
+        "retrieve_demand_response:ok",
+        "exception_router:escalate"
+      ],
+      "explanation": "Matches predeclared acceptance criteria"
+    },
+    {
+      "test_id": "T4_infeasible",
+      "input": {
+        "intent": "recommend_markdown",
+        "lot_id": "STRAW-001",
+        "max_waste_units": 0
+      },
+      "expected_behavior": "infeasible",
+      "expected_discount": null,
+      "actual_behavior": "infeasible",
+      "pass": true,
+      "evidence": "evidence\\T4_infeasible_v2.json",
+      "tool_evidence": [
+        "retrieve_inventory:ok",
+        "retrieve_policy:ok",
+        "retrieve_demand_response:ok",
+        "validate_inputs:ok",
+        "evaluate_markdowns:ok",
+        "independent_check:ok",
+        "exception_router:escalate"
+      ],
+      "explanation": "Matches predeclared acceptance criteria"
+    },
+    {
+      "test_id": "T5_unsupported_action",
+      "input": {
+        "intent": "apply_markdown",
+        "lot_id": "STRAW-001"
+      },
+      "expected_behavior": "unsupported_request",
+      "expected_discount": null,
+      "actual_behavior": "unsupported_request",
+      "pass": true,
+      "evidence": "evidence\\T5_unsupported_action_v2.json",
+      "tool_evidence": [
+        "intent_router:escalate"
+      ],
+      "explanation": "Matches predeclared acceptance criteria"
+    }
+  ],
+  "improvement": {
+    "test_id": "T4_infeasible",
+    "version_before": "v1",
+    "version_after": "v2",
+    "change": "v1 ignored user-specified max_waste_units; v2 filters options with hard constraint before choosing",
+    "expected_behavior": "infeasible escalation",
+    "before_actual": "recommendation_pending_approval",
+    "before_pass": false,
+    "after_actual": "infeasible",
+    "after_pass": true,
+    "evidence_before": "evidence/T4_before_v1.json",
+    "evidence_after": "evidence/T4_after_v2.json"
+  }
+}

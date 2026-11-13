@@ -1,0 +1,16 @@
+{
+  "policy_id": "FRESH-2026-01",
+  "version": "2.0",
+  "source": "Synthetic store policy created for BIA674 prototype",
+  "currency": "USD",
+  "permitted_discounts": [0.0, 0.2, 0.4],
+  "minimum_selling_price": 3.5,
+  "default_demand_multiplier": 1.0,
+  "decision_cutoff_days": 0,
+  "max_record_age_days": 3,
+  "disposition_authority": "recommendation_only",
+  "approval_required": ["apply_markdown", "donate", "dispose", "place_order", "contact_supplier"],
+  "prohibited_autonomous_actions": ["apply_markdown", "donate", "dispose", "place_order", "contact_supplier"],
+  "financial_model": "Decision-relevant contribution: sales*(price-variable_handling_cost) - unsold*disposal_cost. Purchase cost and refund amounts assumed sunk/unchanged across alternatives; excludes taxes, labor changes and fixed overhead.",
+  "source_priority": ["store_policy.json", "inventory.csv", "demand_response.csv"]
+}
